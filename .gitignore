@@ -1,7 +1,7 @@
 # Build
 bin/
 obj/
-
+.vscode
 .vs/
 *.user
 *.suo
